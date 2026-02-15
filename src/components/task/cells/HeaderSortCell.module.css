@@ -1,0 +1,46 @@
+.trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 4px;
+  margin: -2px -4px;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.trigger:hover {
+  background: var(--color-bg-hover);
+  color: var(--color-text-primary);
+}
+
+.trigger.active {
+  color: var(--color-accent);
+}
+
+.arrows {
+  display: flex;
+  flex-direction: column;
+  gap: -2px;
+}
+
+.arrowUp,
+.arrowDown {
+  opacity: 0.3;
+  transition: opacity var(--transition-fast);
+}
+
+.trigger:hover .arrowUp,
+.trigger:hover .arrowDown {
+  opacity: 0.5;
+}
+
+.arrowActive {
+  opacity: 1 !important;
+  color: var(--color-accent);
+}

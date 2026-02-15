@@ -1,0 +1,156 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-xl);
+  border-bottom: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.viewTitle {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-accent);
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.addBtn:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.spacer {
+  flex: 1;
+}
+
+.tableWrapper {
+  flex: 1;
+  overflow: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  min-width: 880px;
+}
+
+.th {
+  position: sticky;
+  top: 0;
+  background: var(--color-bg-secondary);
+  padding: var(--spacing-sm) var(--spacing-md);
+  text-align: left;
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+  z-index: 1;
+}
+
+.colDrag { width: 32px; }
+.colStatus { width: 80px; }
+.colName { width: 180px; }
+.colDesc { width: 180px; }
+.colRequester { width: 90px; }
+.colAssignee { width: 90px; }
+.colDeadline { width: 110px; }
+.colFolder { width: 140px; }
+.colSource { width: 70px; }
+.colDetail { width: 56px; }
+
+.row {
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color var(--transition-fast);
+  cursor: default;
+}
+
+.row:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.rowSelected {
+  background-color: var(--color-bg-selected);
+}
+
+.td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  vertical-align: middle;
+  overflow: hidden;
+}
+
+.tdStatus {
+  overflow: visible;
+}
+
+.dragHandle {
+  cursor: grab;
+  text-align: center;
+  padding: var(--spacing-sm) var(--spacing-xs);
+  color: var(--color-text-secondary);
+}
+
+.tdDetail {
+  text-align: center;
+  overflow: visible;
+}
+
+.detailBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: var(--color-accent);
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  background: transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.detailBtn:hover {
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-xl);
+  color: var(--color-text-placeholder);
+  font-size: var(--font-size-base);
+  height: 200px;
+}
+
+.emptyCell {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: var(--color-text-placeholder);
+  font-size: var(--font-size-sm);
+}

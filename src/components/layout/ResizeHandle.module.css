@@ -1,0 +1,21 @@
+.handle {
+  width: 4px;
+  cursor: col-resize;
+  background-color: transparent;
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast);
+  position: relative;
+}
+
+.handle::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -3px;
+  right: -3px;
+  bottom: 0;
+}
+
+.handle:hover {
+  background-color: var(--color-accent);
+}

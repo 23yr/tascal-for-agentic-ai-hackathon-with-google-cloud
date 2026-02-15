@@ -1,0 +1,22 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  font-size: var(--font-size-xs);
+  border-radius: 9px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.incomplete {
+  color: var(--color-status-incomplete);
+  background-color: var(--color-status-incomplete-bg);
+}
+
+.complete {
+  color: var(--color-status-complete);
+  background-color: var(--color-status-complete-bg);
+}

@@ -1,0 +1,35 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // チャンネル配下のタスクコレクション
+    match /channels/{channelId}/tasks/{taskId} {
+      allow read, write: if true;
+    }
+
+    // チャンネル配下のフォルダコレクション
+    match /channels/{channelId}/folders/{folderId} {
+      allow read, write: if true;
+    }
+
+    // チャンネル配下のメッセージコレクション
+    match /channels/{channelId}/messages/{messageId} {
+      allow read, write: if true;
+    }
+
+    // グローバルなタスクコレクション（フロントエンド用）
+    match /tasks/{taskId} {
+      allow read, write: if true;
+    }
+
+    // グローバルなフォルダコレクション（フロントエンド用）
+    match /folders/{folderId} {
+      allow read, write: if true;
+    }
+
+    // その他のドキュメントはデフォルトで拒否
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

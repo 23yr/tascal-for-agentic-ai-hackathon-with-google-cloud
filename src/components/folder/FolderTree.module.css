@@ -1,0 +1,159 @@
+.allTasksBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  margin-bottom: var(--spacing-xs);
+}
+
+.allTasksBtn:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.allTasksBtnActive {
+  background-color: var(--color-bg-selected);
+  color: var(--color-accent);
+}
+
+.detectedFolder {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  margin-bottom: var(--spacing-xs);
+  gap: var(--spacing-sm);
+}
+
+.detectedFolder:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.detectedFolderActive {
+  background-color: var(--color-bg-selected);
+}
+
+.detectedLabel {
+  flex: 1;
+  text-align: left;
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.detectedCount {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-secondary);
+  margin-right: var(--spacing-xs);
+}
+
+.addFolderBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  margin-top: var(--spacing-xs);
+}
+
+.addFolderBtn:hover {
+  background-color: var(--color-bg-hover);
+  color: var(--color-text-primary);
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--color-border);
+  margin: var(--spacing-sm) var(--spacing-md);
+}
+
+.folderItem {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: var(--spacing-xs) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  cursor: pointer;
+  gap: var(--spacing-xs);
+  position: relative;
+}
+
+.folderItem:hover {
+  background-color: var(--color-bg-hover);
+}
+
+.folderItemActive {
+  background-color: var(--color-bg-selected);
+}
+
+.folderIcon {
+  color: var(--color-text-secondary);
+  flex-shrink: 0;
+}
+
+.folderName {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: left;
+  color: var(--color-text-primary);
+}
+
+.folderBadges {
+  display: flex;
+  gap: 2px;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.moreBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  opacity: 0;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.folderItem:hover .moreBtn {
+  opacity: 1;
+}
+
+.moreBtn:hover {
+  background-color: var(--color-bg-active);
+  color: var(--color-text-primary);
+}
+
+.nameInput {
+  flex: 1;
+  padding: 1px 4px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-sm);
+  background: var(--color-bg-primary);
+  min-width: 0;
+}
+
+.dropHighlight {
+  background-color: var(--color-bg-selected) !important;
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}

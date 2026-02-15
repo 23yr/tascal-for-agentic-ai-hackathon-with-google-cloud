@@ -1,0 +1,120 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" version="29.3.8">
+  <diagram id="taskal-arch" name="taskal Architecture">
+    <mxGraphModel dx="1051" dy="678" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g_chat" parent="1" style="swimlane;startSize=28;rounded=1;arcSize=8;fillColor=#FFE0B2;strokeColor=#E65100;fontStyle=1;fontSize=13;whiteSpace=wrap;html=1;" value="チャットプラットフォーム" vertex="1">
+          <mxGeometry height="120" width="380" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="slack" parent="g_chat" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=12;" value="Slack" vertex="1">
+          <mxGeometry height="50" width="145" x="22.5" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="line_svc" parent="g_chat" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF3E0;strokeColor=#E65100;fontSize=12;" value="LINE" vertex="1">
+          <mxGeometry height="50" width="145" x="212.5" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="browser" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECEFF1;strokeColor=#546E7A;fontSize=13;fontStyle=1;" value="ブラウザ" vertex="1">
+          <mxGeometry height="55" width="150" x="660" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="g_cf" parent="1" style="swimlane;startSize=28;rounded=1;arcSize=8;fillColor=#BBDEFB;strokeColor=#1565C0;fontStyle=1;fontSize=13;whiteSpace=wrap;html=1;" value="Cloud Functions" vertex="1">
+          <mxGeometry height="350" width="380" x="40" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="slack_wh" parent="g_cf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=12;" value="Slack Adapter" vertex="1">
+          <mxGeometry height="50" width="160" x="15" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="line_wh" parent="g_cf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=12;" value="LINE Adapter" vertex="1">
+          <mxGeometry height="50" width="160" x="205" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="pipeline" parent="g_cf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=12;" value="AI Pipeline" vertex="1">
+          <mxGeometry height="50" width="160" x="15" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="ai_module" parent="g_cf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=12;" value="AI Module" vertex="1">
+          <mxGeometry height="50" width="160" x="205" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="rest_api" parent="g_cf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F2FD;strokeColor=#1565C0;fontSize=12;" value="REST API" vertex="1">
+          <mxGeometry height="50" width="185" x="97.5" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="vertex" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E1BEE7;strokeColor=#6A1B9A;fontSize=13;fontStyle=1;" value="Vertex AI Gemini" vertex="1">
+          <mxGeometry height="55" width="170" x="460" y="352.5" as="geometry" />
+        </mxCell>
+        <mxCell id="g_spa" parent="1" style="swimlane;startSize=28;rounded=1;arcSize=8;fillColor=#C8E6C9;strokeColor=#2E7D32;fontStyle=1;fontSize=13;whiteSpace=wrap;html=1;" value="React SPA" vertex="1">
+          <mxGeometry height="350" width="310" x="660" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="pages" parent="g_spa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=12;" value="Pages / Components" vertex="1">
+          <mxGeometry height="50" width="280" x="15" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="state" parent="g_spa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=12;" value="Context Providers" vertex="1">
+          <mxGeometry height="50" width="280" x="15" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="api_client" parent="g_spa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=12;" value="API Client" vertex="1">
+          <mxGeometry height="50" width="130" x="20" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="fb_sdk" parent="g_spa" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F5E9;strokeColor=#2E7D32;fontSize=12;" value="Firebase SDK" vertex="1">
+          <mxGeometry height="50" width="130" x="160" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#FFF9C4;strokeColor=#F57F17;fontSize=13;fontStyle=1;" value="Firestore tascal" vertex="1">
+          <mxGeometry height="65" width="220" x="390" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="e_slack" edge="1" parent="1" source="slack" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="slack_wh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_line" edge="1" parent="1" source="line_svc" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#E65100;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="line_wh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_swh_pipe" edge="1" parent="1" source="slack_wh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="pipeline">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_lwh_pipe" edge="1" parent="1" source="line_wh" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="325" y="333" />
+              <mxPoint x="200" y="333" />
+              <mxPoint x="200" y="355" />
+            </Array>
+            <mxPoint x="200" y="355" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pipe_ai" edge="1" parent="1" source="pipeline" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ai_module">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ai_vertex" edge="1" parent="1" source="ai_module" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6A1B9A;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="vertex">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_pipe_db" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F57F17;strokeWidth=2;entryX=0.2;entryY=0;entryDx=0;entryDy=0;" target="db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="90" y="590" />
+              <mxPoint x="434" y="590" />
+            </Array>
+            <mxPoint x="90" y="410" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_rest_db" edge="1" parent="1" source="rest_api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F57F17;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.4;entryY=0;entryDx=0;entryDy=0;" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_browser_pages" edge="1" parent="1" source="browser" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.217;entryY=0.073;entryDx=0;entryDy=0;entryPerimeter=0;" target="pages">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pages_state" edge="1" parent="1" source="pages" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_state_api" edge="1" parent="1" source="state" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="api_client">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_state_fb" edge="1" parent="1" source="state" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2E7D32;strokeWidth=2;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="fb_sdk">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_apicli_rest" edge="1" parent="1" source="api_client" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1565C0;strokeWidth=2;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="rest_api">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_fb_db" edge="1" parent="1" source="fb_sdk" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#F57F17;strokeWidth=2;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;" target="db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
